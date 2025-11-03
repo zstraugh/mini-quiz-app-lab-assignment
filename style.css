@@ -1,0 +1,47 @@
+body{
+  font-family: 'Courier New', Courier, monospace;
+  background-color: aliceblue;
+  color: black;
+  padding: 20px;
+
+}
+
+h1{
+  color : black;
+}
+
+form{
+  background-color: rgb(139, 166, 199);
+  padding: 15px;
+  border: 1px solid black;
+}
+
+input{
+  width: 300px;
+  padding: 5px;
+  margin : 10px;
+}
+
+button{
+  padding: 10px 20px;
+  background-color: rgb(13, 34, 67);
+  color: white;
+  border:none;
+  cursor:pointer;
+
+}
+
+button:hover{
+  background-color: black;
+}
+
+ol {
+  margin-top: 20px;
+}
+
+li{
+  background-color: rgb(120, 120, 255);
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 5px solid blue;
+}

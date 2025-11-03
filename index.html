@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Mini Quiz App</title>
+  
+</head>
+<body>
+  <h1>Mini Quiz App</h1>
+
+  <form id="quizform">
+    <label >1. Who lives in a pineapple under the sea?</label>
+    <input type="text" id="q1" > <br> <br>
+
+    <label>2. What color is the sky?</label>
+    <input type="text" id="q2"> <br> <br>
+
+    <label>3. Are tomatos a fruit?</label>
+    <input type="text" id="q3"> <br> <br>
+
+    <label>4. Do pineapples belong on pizza?</label>
+    <input type="text" id="q4"> <br> <br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+
+  </form>
+
+  <div id="quizOutput"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
